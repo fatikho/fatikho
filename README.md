@@ -77,7 +77,7 @@ My focus is making cybersecurity knowledge practical, accessible, and relevant t
 
 ## 📫 Connect With Me
 
-- LinkedIn: [My Linkedin]([https://www.linkedin.com/](https://www.linkedin.com/in/fatikho-kautsar-240685201/))
+- LinkedIn: [My Linkedin](https://www.linkedin.com/in/fatikho-kautsar-240685201/)
 - Youtube: [My Youtube Video](https://www.youtube.com/@cegressor)
 
 ---
