@@ -43,7 +43,7 @@ def get_languages(repos):
         try:
             totals.update(api(f"/repos/{repo['full_name']}/languages"))
         except HTTPError as err:
-            if err.code not in (403, 404):
+            if err.code != 404:
                 raise
     return totals
 
@@ -63,14 +63,14 @@ def render_svg(repos, languages, stars, forks):
 <text x="44" y="117" fill="#8FA1BD" font-family="Inter,Arial,sans-serif" font-size="13">Automatically generated from public GitHub repositories</text>''']
     for i, (label, value, note) in enumerate(cards):
         x = 44 + i * 280
-        parts.extend([f'<rect x="{x}" y="145" width="252" height="94" rx="16" fill="#111C31" stroke="#273A59"/>', f'<text x="{x+18}" y="172" fill="#91A4C2" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">{escape(label)}</text>', f'<text x="{x+18}" y="212" fill="#F2F6FF" font-family="Inter,Arial,sans-serif" font-size="29" font-weight="700">{escape(value)}</text>', f'<text x="{x+92}" y="210" fill="#7185A5" font-family="Inter,Arial,sans-serif" font-size="12">{escape(note)}</text>'])
+        parts.extend([f'<rect x="{x}" y="145" width="252" height="94" rx="16" fill="#111C31" stroke="#273A59"/>', f'<text x="{x+18}" y="172" fill="#91A4C2" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">{escape(label)}</text>', f'<text x="{x+18}" y="212" fill="#F2F6FF" font-family="Inter,Arial,sans-serif" font-size="29" font-weight="700">{escape(value)}</text>', f'<text x="{x+128}" y="210" fill="#7185A5" font-family="Inter,Arial,sans-serif" font-size="12">{escape(note)}</text>'])
     parts.extend(['<text x="44" y="282" fill="#F2F6FF" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">LANGUAGE DISTRIBUTION</text>', '<text x="645" y="282" fill="#F2F6FF" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">RECENTLY UPDATED</text>'])
-    y = 316
+    y = 310
     if top_langs:
         for i, (name, size) in enumerate(top_langs):
             pct, color = size / total_bytes, palette[i % len(palette)]
             parts.extend([f'<text x="44" y="{y+5}" fill="#C8D4E8" font-family="Inter,Arial,sans-serif" font-size="13">{escape(name)}</text>', f'<rect x="170" y="{y-9}" width="360" height="10" rx="5" fill="#1D2A42"/><rect x="170" y="{y-9}" width="{max(4,360*pct):.1f}" height="10" rx="5" fill="{color}"/>', f'<text x="550" y="{y+5}" fill="#8194B2" font-family="Inter,Arial,sans-serif" font-size="12">{pct:.0%}</text>'])
-            y += 33
+            y += 30
     else:
         parts.append('<text x="44" y="320" fill="#8194B2" font-family="Inter,Arial,sans-serif" font-size="13">Language data will appear when repositories contain code.</text>')
     y = 316
