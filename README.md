@@ -4,31 +4,36 @@
 
 ### CYBERSECURITY · GOVERNANCE · SECURITY ENGINEERING
 
-**Turning security requirements into clear, practical outcomes.**
+**Practical security. Clear governance. Resilient operations.**
 
 [LinkedIn](https://www.linkedin.com/in/fatikho-kautsar-240685201/) · [Cegressor on YouTube](https://www.youtube.com/@cegressor)
 
 </div>
 
----
+Cybersecurity and information security professional working across **governance, risk and compliance (GRC)**, security engineering, incident response, penetration testing, and cyber threat intelligence. My work spans public and private sector environments, security assessment, framework implementation, operational resilience, and cybersecurity education. Engagements are described at a high level to respect confidentiality and client security requirements.
 
-## Profile
+<!-- PROFILE-DASHBOARD:START -->
+![Fatikho's live GitHub dashboard](assets/dashboard.svg)
 
-Cybersecurity and information security professional working across **governance, risk and compliance (GRC)**, security engineering, incident response, penetration testing, and cyber threat intelligence. I bring a practical perspective to security assessment, framework implementation, operational resilience, and cybersecurity education.
+**3** public repositories&nbsp; · &nbsp;**0** stars&nbsp; · &nbsp;**0** forks&nbsp; · &nbsp;**1** languages
 
-My work spans public and private sector environments. Engagements are described at a high level to respect confidentiality and client security requirements.
+### Project portfolio
 
-## Focus areas
+| Project | Focus | Language | Stars |
+| --- | --- | --- | ---: |
+| [personal-news-intelligence-bot](https://github.com/fatikho/personal-news-intelligence-bot) | Python automation that filters news feeds by topic and delivers relevant updates through Telegram. | Python | 0 |
+| [GRC](https://github.com/fatikho/GRC) | GRC working materials for ISMS gap analysis, Statement of Applicability, and privacy operations. | — | 0 |
+| [Cybersecurity-Labs](https://github.com/fatikho/Cybersecurity-Labs) | Practical cybersecurity labs and learning materials for PCAP analysis and incident response. | — | 0 |
 
-| Governance & risk | Security operations | Intelligence & engineering |
-| --- | --- | --- |
-| ISO/IEC 27001, 27032, 27701 · NIST CSF · COBIT 2019 · risk assessment | Security assessment · incident handling · digital investigation · EDR validation | Threat analysis · fraud and scam investigation · Python automation · security monitoring |
+**Languages by code volume:** **Python** 100%  
+*Dashboard data refreshed 2026-12-15 07:18 UTC.*
+<!-- PROFILE-DASHBOARD:END -->
 
-## Selected work
+## Areas of focus
 
-- **[Cybersecurity Labs](https://github.com/fatikho/Cybersecurity-Labs)** — Practical investigation and learning materials, including PCAP analysis and incident response exercises.
-- **[GRC](https://github.com/fatikho/GRC)** — Governance and privacy working materials, including ISMS gap analysis, Statement of Applicability, and Records of Processing Activities.
-- **[Personal News Intelligence Bot](https://github.com/fatikho/personal-news-intelligence-bot)** — Python automation that filters RSS news by topic and sends relevant updates to Telegram.
+- **Governance & risk:** ISO/IEC 27001, 27032, 27701 · NIST CSF · COBIT 2019 · security risk assessment
+- **Security operations:** security assessment · incident handling · digital investigation · endpoint defense validation
+- **Intelligence & engineering:** threat analysis · fraud and scam investigation · Python automation · security monitoring
 
 ## Credentials
 
