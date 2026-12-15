@@ -26,7 +26,15 @@ Cybersecurity and information security professional working across **governance,
 | [Cybersecurity-Labs](https://github.com/fatikho/Cybersecurity-Labs) | Practical cybersecurity labs and learning materials for PCAP analysis and incident response. | — | 0 |
 
 **Languages by code volume:** **Python** 100%  
-*Dashboard data refreshed 2026-12-15 07:19 UTC.*
+*Dashboard data refreshed 2026-12-15 07:28 UTC.*
+
+### Live terminal
+
+![Automated GitHub profile terminal](assets/terminal.svg)
+
+### Portfolio radar
+
+![Automatically updated GitHub portfolio radar](assets/radar.svg)
 <!-- PROFILE-DASHBOARD:END -->
 
 ## Areas of focus
