@@ -21,12 +21,12 @@ Cybersecurity and information security professional working across **governance,
 
 | Project | Focus | Language | Stars |
 | --- | --- | --- | ---: |
+| [Cybersecurity-Labs](https://github.com/fatikho/Cybersecurity-Labs) | Practical cybersecurity labs and learning materials for PCAP analysis and incident response. | — | 0 |
 | [personal-news-intelligence-bot](https://github.com/fatikho/personal-news-intelligence-bot) | Python automation that filters news feeds by topic and delivers relevant updates through Telegram. | Python | 0 |
 | [GRC](https://github.com/fatikho/GRC) | GRC working materials for ISMS gap analysis, Statement of Applicability, and privacy operations. | — | 0 |
-| [Cybersecurity-Labs](https://github.com/fatikho/Cybersecurity-Labs) | Practical cybersecurity labs and learning materials for PCAP analysis and incident response. | — | 0 |
 
 **Languages by code volume:** **Python** 100%  
-*Dashboard data refreshed 2026-12-17 00:02 UTC.*
+*Dashboard data refreshed 2026-12-17 05:48 UTC.*
 
 ### Live terminal
 
