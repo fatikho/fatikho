@@ -15,18 +15,19 @@ Cybersecurity and information security professional working across **governance,
 <!-- PROFILE-DASHBOARD:START -->
 ![Fatikho's live GitHub dashboard](assets/dashboard.svg)
 
-**3** public repositories&nbsp; · &nbsp;**0** stars&nbsp; · &nbsp;**0** forks&nbsp; · &nbsp;**1** languages
+**4** public repositories&nbsp; · &nbsp;**0** stars&nbsp; · &nbsp;**0** forks&nbsp; · &nbsp;**4** languages
 
 ### Project portfolio
 
 | Project | Focus | Language | Stars |
 | --- | --- | --- | ---: |
+| [zkp-aml-demo](https://github.com/fatikho/zkp-aml-demo) | Browser-based AML/CFT verification demo with SHA-256 Merkle proofs and a simulated ZKP flow; fictional data only. | CSS | 0 |
 | [Cybersecurity-Labs](https://github.com/fatikho/Cybersecurity-Labs) | Practical cybersecurity labs and learning materials for PCAP analysis and incident response. | — | 0 |
 | [personal-news-intelligence-bot](https://github.com/fatikho/personal-news-intelligence-bot) | Python automation that filters news feeds by topic and delivers relevant updates through Telegram. | Python | 0 |
 | [GRC](https://github.com/fatikho/GRC) | GRC working materials for ISMS gap analysis, Statement of Applicability, and privacy operations. | — | 0 |
 
-**Languages by code volume:** **Python** 100%  
-*Dashboard data refreshed 2026-12-18 05:18 UTC.*
+**Languages by code volume:** **CSS** 37% · **JavaScript** 29% · **HTML** 25% · **Python** 10%  
+*Dashboard data refreshed 2026-12-18 09:22 UTC.*
 
 ### Live terminal
 

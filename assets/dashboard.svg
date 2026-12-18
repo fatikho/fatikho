@@ -8,7 +8,7 @@
 <text x="44" y="117" fill="#8FA1BD" font-family="Inter,Arial,sans-serif" font-size="13">Automatically generated from public GitHub repositories</text>
 <rect x="44" y="145" width="252" height="94" rx="16" fill="#111C31" stroke="#273A59"/>
 <text x="62" y="172" fill="#91A4C2" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">PUBLIC REPOSITORIES</text>
-<text x="62" y="212" fill="#F2F6FF" font-family="Inter,Arial,sans-serif" font-size="29" font-weight="700">3</text>
+<text x="62" y="212" fill="#F2F6FF" font-family="Inter,Arial,sans-serif" font-size="29" font-weight="700">4</text>
 <text x="172" y="210" fill="#7185A5" font-family="Inter,Arial,sans-serif" font-size="12">Open-source work</text>
 <rect x="324" y="145" width="252" height="94" rx="16" fill="#111C31" stroke="#273A59"/>
 <text x="342" y="172" fill="#91A4C2" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">STARS</text>
@@ -20,18 +20,29 @@
 <text x="732" y="210" fill="#7185A5" font-family="Inter,Arial,sans-serif" font-size="12">Shared &amp; extended</text>
 <rect x="884" y="145" width="252" height="94" rx="16" fill="#111C31" stroke="#273A59"/>
 <text x="902" y="172" fill="#91A4C2" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">LANGUAGES</text>
-<text x="902" y="212" fill="#F2F6FF" font-family="Inter,Arial,sans-serif" font-size="29" font-weight="700">1</text>
+<text x="902" y="212" fill="#F2F6FF" font-family="Inter,Arial,sans-serif" font-size="29" font-weight="700">4</text>
 <text x="1012" y="210" fill="#7185A5" font-family="Inter,Arial,sans-serif" font-size="12">Across public code</text>
 <text x="44" y="282" fill="#F2F6FF" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">LANGUAGE DISTRIBUTION</text>
 <text x="645" y="282" fill="#F2F6FF" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700">RECENTLY UPDATED</text>
-<text x="44" y="315" fill="#C8D4E8" font-family="Inter,Arial,sans-serif" font-size="13">Python</text>
-<rect x="170" y="301" width="360" height="10" rx="5" fill="#1D2A42"/><rect x="170" y="301" width="360.0" height="10" rx="5" fill="#66E3FF"/>
-<text x="550" y="315" fill="#8194B2" font-family="Inter,Arial,sans-serif" font-size="12">100%</text>
-<text x="645" y="316" fill="#DDE8F8" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600">Cybersecurity-Labs</text>
-<text x="645" y="333" fill="#8194B2" font-family="Inter,Arial,sans-serif" font-size="11">Practical cybersecurity labs and learning materials for PC  ·  Project</text>
-<text x="645" y="354" fill="#DDE8F8" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600">personal-news-intelligence-bot</text>
-<text x="645" y="371" fill="#8194B2" font-family="Inter,Arial,sans-serif" font-size="11">Python automation that filters news feeds by topic and del  ·  Python</text>
-<text x="645" y="392" fill="#DDE8F8" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600">GRC</text>
-<text x="645" y="409" fill="#8194B2" font-family="Inter,Arial,sans-serif" font-size="11">GRC working materials for ISMS gap analysis, Statement of   ·  Project</text>
-<text x="44" y="461" fill="#7185A5" font-family="Inter,Arial,sans-serif" font-size="11">LAST GENERATED  /  2026-12-18 05:18 UTC</text>
+<text x="44" y="315" fill="#C8D4E8" font-family="Inter,Arial,sans-serif" font-size="13">CSS</text>
+<rect x="170" y="301" width="360" height="10" rx="5" fill="#1D2A42"/><rect x="170" y="301" width="134.2" height="10" rx="5" fill="#66E3FF"/>
+<text x="550" y="315" fill="#8194B2" font-family="Inter,Arial,sans-serif" font-size="12">37%</text>
+<text x="44" y="345" fill="#C8D4E8" font-family="Inter,Arial,sans-serif" font-size="13">JavaScript</text>
+<rect x="170" y="331" width="360" height="10" rx="5" fill="#1D2A42"/><rect x="170" y="331" width="102.8" height="10" rx="5" fill="#9A8CFF"/>
+<text x="550" y="345" fill="#8194B2" font-family="Inter,Arial,sans-serif" font-size="12">29%</text>
+<text x="44" y="375" fill="#C8D4E8" font-family="Inter,Arial,sans-serif" font-size="13">HTML</text>
+<rect x="170" y="361" width="360" height="10" rx="5" fill="#1D2A42"/><rect x="170" y="361" width="88.7" height="10" rx="5" fill="#49D6A4"/>
+<text x="550" y="375" fill="#8194B2" font-family="Inter,Arial,sans-serif" font-size="12">25%</text>
+<text x="44" y="405" fill="#C8D4E8" font-family="Inter,Arial,sans-serif" font-size="13">Python</text>
+<rect x="170" y="391" width="360" height="10" rx="5" fill="#1D2A42"/><rect x="170" y="391" width="34.4" height="10" rx="5" fill="#FFB86B"/>
+<text x="550" y="405" fill="#8194B2" font-family="Inter,Arial,sans-serif" font-size="12">10%</text>
+<text x="645" y="316" fill="#DDE8F8" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600">zkp-aml-demo</text>
+<text x="645" y="333" fill="#8194B2" font-family="Inter,Arial,sans-serif" font-size="11">Browser-based AML/CFT verification demo with SHA-256 Merkl  ·  CSS</text>
+<text x="645" y="354" fill="#DDE8F8" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600">Cybersecurity-Labs</text>
+<text x="645" y="371" fill="#8194B2" font-family="Inter,Arial,sans-serif" font-size="11">Practical cybersecurity labs and learning materials for PC  ·  Project</text>
+<text x="645" y="392" fill="#DDE8F8" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600">personal-news-intelligence-bot</text>
+<text x="645" y="409" fill="#8194B2" font-family="Inter,Arial,sans-serif" font-size="11">Python automation that filters news feeds by topic and del  ·  Python</text>
+<text x="645" y="430" fill="#DDE8F8" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600">GRC</text>
+<text x="645" y="447" fill="#8194B2" font-family="Inter,Arial,sans-serif" font-size="11">GRC working materials for ISMS gap analysis, Statement of   ·  Project</text>
+<text x="44" y="461" fill="#7185A5" font-family="Inter,Arial,sans-serif" font-size="11">LAST GENERATED  /  2026-12-18 09:22 UTC</text>
 <text x="1156" y="461" text-anchor="end" fill="#66E3FF" font-family="Inter,Arial,sans-serif" font-size="11">AUTOMATED PROFILE SYSTEM  ·  GITHUB ACTIONS</text></svg>
