@@ -163,13 +163,15 @@ def render_radar(repos, languages, stars, forks):
 def render_section(repos, languages, stars, forks):
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     top = sorted(repos, key=lambda r: (r["stargazers_count"], r["pushed_at"] or ""), reverse=True)
-    rows = ["| Project | Focus | Language | Stars |", "| --- | --- | --- | ---: |"]
+    rows = ["| Project | Focus | Language | Stars | Demo |", "| --- | --- | --- | ---: | --- |"]
     for repo in top:
-        name = repo["name"].replace("|", "\\|")
+        display_name = {"zkp-aml-demo": "Proofline"}.get(repo["name"], repo["name"])
+        name = display_name.replace("|", "\\|")
         description = (repo.get("description") or "Project details in repository").replace("|", "\\|")
-        rows.append(f"| [{name}](https://github.com/{repo['full_name']}) | {description} | {repo.get('language') or '—'} | {repo['stargazers_count']} |")
+        demo = "[Open demo](https://fatikho.github.io/zkp-aml-demo/)" if repo["name"] == "zkp-aml-demo" else "—"
+        rows.append(f"| [{name}](https://github.com/{repo['full_name']}) | {description} | {repo.get('language') or '—'} | {repo['stargazers_count']} | {demo} |")
     if not top:
-        rows.append("| No public projects yet | | | 0 |")
+        rows.append("| No public projects yet | | | 0 | — |")
     total = sum(languages.values()) or 1
     langs = " · ".join(f"**{escape(name)}** {size/total:.0%}" for name, size in languages.most_common(6)) or "No language data yet"
     return f'''![Fatikho's live GitHub dashboard](assets/dashboard.svg)

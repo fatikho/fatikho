@@ -6,11 +6,11 @@
 
 **Practical security. Clear governance. Resilient operations.**
 
-[LinkedIn](https://www.linkedin.com/in/fatikho-kautsar-240685201/) · [Cegressor on YouTube](https://www.youtube.com/@cegressor)
+[LinkedIn](https://www.linkedin.com/in/fatikho-kautsar-240685201/) · [Cegressor on YouTube](https://www.youtube.com/@cegressor) · [Proofline live demo](https://fatikho.github.io/zkp-aml-demo/)
 
 </div>
 
-Cybersecurity and information security professional working across **governance, risk and compliance (GRC)**, security engineering, incident response, penetration testing, and cyber threat intelligence. My work spans public and private sector environments, security assessment, framework implementation, operational resilience, and cybersecurity education. Engagements are described at a high level to respect confidentiality and client security requirements.
+Cybersecurity and information security professional working across **governance, risk and compliance (GRC)**, security engineering, incident response, penetration testing, and cyber threat intelligence. I focus on evidence-led assessments, practical security controls, operational resilience, and clear communication. Engagements are described at a high level to respect confidentiality and client security requirements.
 
 <!-- PROFILE-DASHBOARD:START -->
 ![Fatikho's live GitHub dashboard](assets/dashboard.svg)
@@ -19,16 +19,16 @@ Cybersecurity and information security professional working across **governance,
 
 ### Project portfolio
 
-| Project | Focus | Language | Stars |
-| --- | --- | --- | ---: |
-| [NusaGuard](https://github.com/fatikho/NusaGuard) | FinGuard AI prototype | — | 0 |
-| [zkp-aml-demo](https://github.com/fatikho/zkp-aml-demo) | Browser-based AML/CFT verification demo with SHA-256 Merkle proofs and a simulated ZKP flow; fictional data only. | CSS | 0 |
-| [Cybersecurity-Labs](https://github.com/fatikho/Cybersecurity-Labs) | Practical cybersecurity labs and learning materials for PCAP analysis and incident response. | — | 0 |
-| [personal-news-intelligence-bot](https://github.com/fatikho/personal-news-intelligence-bot) | Python automation that filters news feeds by topic and delivers relevant updates through Telegram. | Python | 0 |
-| [GRC](https://github.com/fatikho/GRC) | GRC working materials for ISMS gap analysis, Statement of Applicability, and privacy operations. | — | 0 |
+| Project | Focus | Language | Stars | Demo |
+| --- | --- | --- | ---: | --- |
+| [Cybersecurity-Labs](https://github.com/fatikho/Cybersecurity-Labs) | Practical cybersecurity labs and learning materials for PCAP analysis and incident response. | — | 0 | — |
+| [NusaGuard](https://github.com/fatikho/NusaGuard) | Synthetic-data scam awareness and reporting prototype for Indonesian users. | CSS | 0 | — |
+| [Proofline](https://github.com/fatikho/zkp-aml-demo) | Browser-based AML/CFT verification demo with SHA-256 Merkle proofs and a simulated ZKP flow; fictional data only. | CSS | 0 | [Open demo](https://fatikho.github.io/zkp-aml-demo/) |
+| [personal-news-intelligence-bot](https://github.com/fatikho/personal-news-intelligence-bot) | Python automation that filters news feeds by topic and delivers relevant updates through Telegram. | Python | 0 | — |
+| [GRC](https://github.com/fatikho/GRC) | GRC working materials for ISMS gap analysis, Statement of Applicability, and privacy operations. | — | 0 | — |
 
-**Languages by code volume:** **CSS** 37% · **JavaScript** 29% · **HTML** 25% · **Python** 10%  
-*Dashboard data refreshed 2026-12-28 06:23 UTC.*
+**Languages by code volume:** **CSS** 45% · **HTML** 25% · **JavaScript** 25% · **Python** 5%  
+*Dashboard data refreshed 2026-12-28 09:07 UTC.*
 
 ### Live terminal
 
@@ -43,11 +43,13 @@ Cybersecurity and information security professional working across **governance,
 
 - **Governance & risk:** ISO/IEC 27001, 27032, 27701 · NIST CSF · COBIT 2019 · security risk assessment
 - **Security operations:** security assessment · incident handling · digital investigation · endpoint defense validation
-- **Intelligence & engineering:** threat analysis · fraud and scam investigation · Python automation · security monitoring
+- **Intelligence & engineering:** threat analysis · fraud and scam investigation · Python automation · security monitoring · privacy engineering prototypes
 
 ## Credentials
 
-EC-Council Certified Incident Handler (ECIH) · CompTIA Security+ · ISO/IEC 27001:2022 Lead Auditor · Certified Cybersecurity Educator Professional (CCEP) · BNSP Information Security Auditor Assistant · Cisco Network Security
+- **Incident response & security:** EC-Council Certified Incident Handler (ECIH) · CompTIA Security+ · Cisco Network Security
+- **Governance & audit:** ISO/IEC 27001:2022 Lead Auditor · BNSP Information Security Auditor Assistant
+- **Education:** Certified Cybersecurity Educator Professional (CCEP)
 
 ## Education & knowledge sharing
 
